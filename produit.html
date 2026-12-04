@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Impression photographique — Mathieu Vandon</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="panier-stockage.js" defer></script>
+    <script src="panier-ui.js" defer></script>
+    <script src="produit.js" defer></script>
+</head>
+<body class="page-produit">
+    <header class="entete-produit">
+        <h1 class="titre-site"><a href="index.html">Mathieu Vandon</a></h1>
+    </header>
+    <a class="retour-galerie" href="impressions.html">← Retour aux impressions</a>
+    <a class="panier-lien" href="panier.html" hidden>Voir le panier</a>
+    <main class="produit" id="contenu-produit">
+        <div class="produit-image-frame">
+            <img class="produit-image" id="image-produit" src="" alt="">
+        </div>
+        <section class="produit-infos">
+            <h2 id="titre-produit">Tirage photographique</h2>
+            <p class="produit-description">Tirage pigmentaire sur papier Hahnemühle.</p>
+            <p class="produit-prix" id="prix-produit">30 €</p>
+            <fieldset class="formats">
+                <legend>Choisissez un format</legend>
+                <label class="format-option">
+                    <input type="radio" name="format" value="30x40" checked>
+                    <span>30 × 40 cm — 30 €</span>
+                </label>
+                <label class="format-option">
+                    <input type="radio" name="format" value="50x70">
+                    <span>50 × 70 cm — 50 €</span>
+                </label>
+            </fieldset>
+            <button class="ajout-panier" id="ajouter-au-panier" type="button">Ajouter au panier</button>
+            <p class="message-panier" id="message-panier" role="status" aria-live="polite" hidden></p>
+        </section>
+    </main>
+    <p class="erreur-produit" id="erreur-produit" hidden>
+        Cette photographie n’existe pas. <a href="impressions.html">Revenir aux impressions</a>
+    </p>
+    <a class="contact-barre" href="mailto:mvandon@yahoo.com">Contact</a>
+</body>
+</html>

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panier — Mathieu Vandon</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="panier-stockage.js" defer></script>
+    <script src="panier.js" defer></script>
+</head>
+<body class="page-panier">
+    <header class="entete-produit">
+        <h1 class="titre-site"><a href="index.html">Mathieu Vandon</a></h1>
+    </header>
+    <a class="retour-galerie" href="impressions.html">← Retour aux impressions</a>
+    <main>
+        <h2 class="titre-panier">Mon panier</h2>
+        <p id="erreur-panier" class="erreur-panier" role="alert" hidden></p>
+        <p id="panier-vide" hidden>Ton panier est vide. <a href="impressions.html">Découvrir les impressions</a></p>
+        <div id="lignes-panier" class="lignes-panier"></div>
+        <section id="resume-panier" class="resume-panier" hidden>
+            <p>Total : <strong id="total-panier">0 €</strong></p>
+        </section>
+        <a id="lien-paiement" class="lien-paiement" href="paiement.html" hidden>Continuer vers le paiement</a>
+    </main>
+    <a class="contact-barre" href="mailto:mvandon@yahoo.com">Contact</a>
+</body>
+</html>
