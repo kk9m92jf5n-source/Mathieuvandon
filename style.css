@@ -150,7 +150,7 @@ body.page-accueil {
 
 .navigation-accueil a {
     color: inherit;
-    font-family: "Helvetica Neue Light", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Garamond Premr Pro Smbd Subh", "Garamond Premr Pro Subh", Garamond, "Times New Roman", serif;
     font-size: clamp(1.8rem, 2.8vw, 2.1rem);
     font-weight: 300;
     text-decoration: none;

@@ -31,7 +31,7 @@ const productNames = {
     21: "MAC Niteroi 02",
     23: "Praia 07",
     24: "Praia 05",
-    25: "Photographie 25"
+    25: "Soño 02"
 };
 
 if (!Number.isInteger(photoNumber) || photoNumber < 1 || photoNumber > 25 || !productNames[photoNumber]) {
