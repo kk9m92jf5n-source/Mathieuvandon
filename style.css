@@ -403,6 +403,12 @@ body.page-produit {
     max-width: 900px;
 }
 
+.demande-remise {
+    margin-top: 40px;
+    padding-top: 24px;
+    border-top: 1px solid #1a1a1a;
+}
+
 .titre-section-commande {
     margin: 28px 0 16px;
     font-size: 1.25rem;
@@ -487,6 +493,10 @@ body.page-produit {
     background: #ffffff;
     color: inherit;
     font: inherit;
+}
+
+.champs-commande input:disabled {
+    background: #eeeeee;
 }
 
 .champs-commande textarea {

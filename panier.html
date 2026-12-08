@@ -5,8 +5,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Panier — Mathieu Vandon</title>
     <link rel="stylesheet" href="style.css">
-    <script src="panier-stockage.js" defer></script>
-    <script src="panier.js" defer></script>
 </head>
 <body class="page-panier">
     <header class="entete-produit">
@@ -15,14 +13,14 @@
     <a class="retour-galerie" href="impressions.html">← Retour aux impressions</a>
     <main>
         <h2 class="titre-panier">Mon panier</h2>
-        <p id="erreur-panier" class="erreur-panier" role="alert" hidden></p>
-        <p id="panier-vide" hidden>Ton panier est vide. <a href="impressions.html">Découvrir les impressions</a></p>
-        <div id="lignes-panier" class="lignes-panier"></div>
-        <section id="resume-panier" class="resume-panier" hidden>
-            <p>Total : <strong id="total-panier">0 €</strong></p>
-        </section>
-        <a id="lien-paiement" class="lien-paiement" href="paiement.html" hidden>Continuer vers le paiement</a>
+        <p>Ton panier et son contenu sont gérés par Snipcart. Ouvre-le pour consulter tes tirages et finaliser ta commande.</p>
+        <button class="lien-paiement bouton-commande snipcart-checkout" type="button">
+            Ouvrir mon panier (<span class="snipcart-items-count">0</span>)
+        </button>
     </main>
     <a class="contact-barre" href="mailto:mvandon@yahoo.com">Contact</a>
+    <script src="snipcart-shipping.js"></script>
+    <script src="snipcart-config.js"></script>
+    <div id="snipcart" data-config-modal-style="side" data-config-add-product-behavior="none" hidden></div>
 </body>
 </html>

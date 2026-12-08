@@ -3,9 +3,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Commande — Mathieu Vandon</title>
+    <title>Paiement — Mathieu Vandon</title>
     <link rel="stylesheet" href="style.css">
-    <script src="panier-stockage.js" defer></script>
     <script src="paiement.js" defer></script>
 </head>
 <body class="page-panier page-paiement">
@@ -14,62 +13,37 @@
     </header>
     <a class="retour-galerie" href="panier.html">← Retour au panier</a>
     <main>
-        <h2 class="titre-panier">Finaliser la commande</h2>
-        <p id="erreur-commande" class="erreur-panier" role="alert" hidden></p>
-        <p id="commande-vide" hidden>Ton panier est vide. <a href="impressions.html">Découvrir les impressions</a></p>
-        <section id="recapitulatif-commande" hidden>
-            <h3 class="titre-section-commande">Contenu du panier</h3>
-            <div id="articles-commande" class="lignes-panier"></div>
-            <p class="total-commande">Total des articles : <strong id="total-commande">0 €</strong></p>
-        </section>
-        <section id="options-commande" hidden>
-            <h3 class="titre-section-commande">Livraison ou remise en main propre</h3>
-            <p class="note-commande">Aucun paiement n’est débité sur ce site. Après l’envoi de ta demande, les modalités de paiement et, le cas échéant, les frais de livraison seront confirmés par e-mail.</p>
-            <form id="formulaire-commande" class="formulaire-commande">
+        <h2 class="titre-panier">Paiement</h2>
+        <p>Le panier, les frais de livraison standard et le paiement sont gérés de manière sécurisée par Snipcart.</p>
+        <button class="lien-paiement bouton-commande snipcart-checkout" type="button">
+            Ouvrir mon panier et payer (<span class="snipcart-items-count">0</span>)
+        </button>
+
+        <section class="demande-remise">
+            <h3 class="titre-section-commande">Demande facultative de remise en main propre</h3>
+            <p class="note-commande">
+                Le règlement inclut par défaut la livraison Colissimo à domicile (5,50 €). Selon les disponibilités, tu peux demander une remise en main propre avec ce formulaire. Si elle est acceptée, les frais de livraison (5,50 €) te seront intégralement remboursés sur ta carte.
+            </p>
+            <form id="formulaire-remise">
                 <fieldset class="choix-remise">
-                    <legend>Comment souhaites-tu recevoir ta commande ?</legend>
-                    <label>
-                        <input type="radio" name="mode-remise" value="livraison" checked>
-                        Livraison à domicile
-                    </label>
-                    <label>
-                        <input type="radio" name="mode-remise" value="main-propre">
-                        Remise en main propre
+                    <label for="demande-remise">
+                        <input id="demande-remise" type="checkbox">
+                        Je souhaite demander une remise en main propre.
                     </label>
                 </fieldset>
-
                 <div class="champs-commande">
-                    <label for="nom-client">Nom complet</label>
-                    <input id="nom-client" name="nom" autocomplete="name" required>
-
-                    <label for="email-client">Adresse e-mail</label>
-                    <input id="email-client" name="email" type="email" autocomplete="email" required>
-
-                    <label for="telephone-client">Téléphone</label>
-                    <input id="telephone-client" name="telephone" type="tel" autocomplete="tel" required>
-
-                    <div id="champs-livraison">
-                        <label for="adresse-client">Adresse</label>
-                        <input id="adresse-client" name="adresse" autocomplete="street-address" required>
-
-                        <label for="code-postal-client">Code postal</label>
-                        <input id="code-postal-client" name="code-postal" autocomplete="postal-code" required>
-
-                        <label for="ville-client">Ville</label>
-                        <input id="ville-client" name="ville" autocomplete="address-level2" required>
-                    </div>
-
-                    <div id="champs-main-propre" hidden>
-                        <label for="message-client">Message de demande d’achat</label>
-                        <textarea id="message-client" name="message" rows="5" required></textarea>
-                    </div>
+                    <label for="numero-commande">Numéro de commande (après paiement)</label>
+                    <input id="numero-commande" autocomplete="off" disabled required>
                 </div>
-                <button class="bouton-commande" type="submit">Préparer la demande par e-mail</button>
+                <button class="bouton-commande" type="submit" disabled>Préparer la demande par e-mail</button>
             </form>
-            <p id="statut-commande" class="statut-commande" role="status" aria-live="polite" hidden></p>
-            <a id="lien-email-commande" class="lien-paiement" href="#" hidden>Ouvrir l’e-mail de commande</a>
+            <p id="statut-remise" class="statut-commande" role="status" aria-live="polite" hidden></p>
+            <a id="lien-email-remise" class="lien-paiement" href="#" hidden>Ouvrir l’e-mail de demande</a>
         </section>
     </main>
     <a class="contact-barre" href="mailto:mvandon@yahoo.com">Contact</a>
+    <script src="snipcart-shipping.js"></script>
+    <script src="snipcart-config.js"></script>
+    <div id="snipcart" data-config-modal-style="side" data-config-add-product-behavior="none" hidden></div>
 </body>
 </html>

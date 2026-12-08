@@ -13,8 +13,21 @@
         <nav class="navigation-accueil" aria-label="Navigation principale">
             <a href="impressions.html">impressions</a>
             <a href="impressions.html">album</a>
+            <a class="snipcart-checkout" href="#">panier <span class="snipcart-items-count">0</span></a>
         </nav>
     </main>
     <a class="contact-barre" href="mailto:mvandon@yahoo.com">Contact</a>
+    <button class="snipcart-add-item" type="button" hidden
+        data-item-id="frais-livraison-colissimo"
+        data-item-name="Livraison colissimo à domicile"
+        data-item-price="5.50"
+        data-item-url="https://kk9m92jf5n-source.github.io/Mathieuvandon/"
+        data-item-description="Livraison Colissimo à domicile."
+        data-item-quantity="1"
+        data-item-max-quantity="1"
+        data-item-shippable="false"></button>
+    <script src="snipcart-shipping.js"></script>
+    <script src="snipcart-config.js"></script>
+    <div id="snipcart" data-config-modal-style="side" data-config-add-product-behavior="none" hidden></div>
 </body>
 </html>
