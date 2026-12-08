@@ -1,10 +1,10 @@
 const navigationLinks = document.querySelectorAll(".navigation-accueil a");
 const viewportQuery = window.matchMedia("(max-width: 759px), (pointer: coarse) and (max-width: 1024px)");
 const photosByOrientation = {
-    portrait: [1, 3, 5, 6, 8, 9, 10, 11, 16, 18, 20, 24],
-    landscape: [2, 4, 7, 12, 13, 14, 15, 17, 19, 21, 22, 23]
+    portrait: [1, 3, 6, 8, 10, 11, 16, 18, 20, 24, 25],
+    landscape: [2, 7, 12, 13, 15, 17, 19, 21, 23]
 };
-const currentPhotos = { portrait: 1, landscape: 14 };
+const currentPhotos = { portrait: 1, landscape: 2 };
 
 function getOrientation() {
     return viewportQuery.matches ? "portrait" : "landscape";

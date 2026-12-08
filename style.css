@@ -96,7 +96,7 @@ footer {
 
 /* Page d'accueil */
 body.page-accueil {
-    --photo-accueil-paysage: url("images/image%20(14).jpg");
+    --photo-accueil-paysage: url("images/image%20(2).jpg");
     --photo-accueil-portrait: url("images/image%20(1).jpg");
     min-height: 100vh;
     min-height: 100svh;
