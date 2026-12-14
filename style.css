@@ -94,6 +94,29 @@ footer {
     color: #999;
 }
 
+footer a {
+    color: inherit;
+    text-decoration: none;
+}
+
+footer a:hover,
+footer a:focus-visible {
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+.pied-page {
+    margin-top: 60px;
+}
+
+.page-accueil .pied-page {
+    position: fixed;
+    left: 16px;
+    bottom: 16px;
+    z-index: 20;
+    margin: 0;
+}
+
 /* Page d'accueil */
 body.page-accueil {
     --photo-accueil-paysage: url("images/image%20(2).jpg");
@@ -513,6 +536,50 @@ body.page-produit {
 
 .page-paiement main [hidden] {
     display: none;
+}
+
+.page-mentions {
+    padding-bottom: 40px;
+}
+
+.mentions {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.mentions h2 {
+    margin-bottom: 44px;
+    font-family: "Garamond Premr Pro Smbd Subh", "Garamond Premr Pro Subh", Garamond, "Times New Roman", serif;
+    font-size: clamp(1.8rem, 4vw, 2.5rem);
+    font-style: italic;
+    font-weight: 600;
+}
+
+.mentions section {
+    margin-bottom: 46px;
+}
+
+.mentions h3 {
+    margin-bottom: 24px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #1a1a1a;
+    font-size: 1.35rem;
+    font-weight: 400;
+}
+
+.mentions h4 {
+    margin: 24px 0 8px;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.mentions p {
+    color: #444444;
+}
+
+.mentions a {
+    color: inherit;
+    text-underline-offset: 3px;
 }
 
 .contact-barre {

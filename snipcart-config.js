@@ -1,5 +1,5 @@
 window.SnipcartSettings = {
-    publicApiKey: "YmEwNDNkMGItY2ZkOC00Y2ZhLTk4NDItYTQ0NDMxNzM4NzJhNjM5MzIyNzIwMjU3NjM1MDk2",
+    publicApiKey: "YTkzNDQ2Y2YtYzVjMi00NGE0LWE2ZDMtYTIzZDFlNDg1ZWE5NjM5MzIyNzIwMjU3NjM1MDk2",
     currency: "eur",
     version: "3.7.1",
     loadStrategy: "on-user-interaction",

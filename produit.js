@@ -6,8 +6,8 @@ const standardFormats = [
     { value: "50x70", label: "50 × 70 cm", price: 50 }
 ];
 const narrowFormats = [
-    { value: "30x20", label: "30 × 20 cm", price: 30 },
-    { value: "60x40", label: "60 × 40 cm", price: 50 }
+    { value: "30x20", label: "30 × 20 cm", price: 25 },
+    { value: "60x40", label: "60 × 40 cm", price: 40 }
 ];
 const narrowPhotoNumbers = new Set([12, 21, 23]);
 const publicSiteUrl = "https://kk9m92jf5n-source.github.io/Mathieuvandon/";
